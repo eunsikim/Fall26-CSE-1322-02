@@ -1,3 +1,6 @@
 test.*
 *.class
 tempCodeRunnerFile.*
+github.csproj
+obj
+bin
